@@ -63,7 +63,14 @@ Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): 
 
 ## Install in one minute
 
-**Claude Code**
+**Claude Code** (as a plugin, inside Claude Code):
+
+```
+/plugin marketplace add trusterity/scam-free-2027
+/plugin install scam-free-2027@trusterity
+```
+
+Or copy the skills by hand:
 
 ```bash
 git clone https://github.com/trusterity/scam-free-2027
@@ -72,7 +79,13 @@ cp -r scam-free-2027/skills/* ~/.claude/skills/
 
 Then just ask your agent one of the questions above.
 
-**Other agents:** each skill is a single `SKILL.md` file in `skills/<name>/`. Copy it wherever your agent loads skills or instructions from.
+**Other agents** that read the open Agent Skills format:
+
+```bash
+npx skills add trusterity/scam-free-2027
+```
+
+Or copy them by hand: each skill is a single `SKILL.md` file in `skills/<name>/`. Put it wherever your agent loads skills or instructions from.
 
 ## Share the gift
 

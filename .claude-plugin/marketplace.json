@@ -1,0 +1,18 @@
+{
+  "name": "trusterity",
+  "description": "Free scam and phishing checks for AI agents, from the Trusterity team.",
+  "owner": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "plugins": [
+    {
+      "name": "scam-free-2027",
+      "source": "./",
+      "description": "Five free scam checks for your AI agent: lookalike domains, inbox phishing sweep, email spoofability, link X-ray and a plain-language scam second opinion.",
+      "version": "1.0.0",
+      "category": "security",
+      "tags": ["phishing", "scam-prevention", "fraud-prevention", "email-security"]
+    }
+  ]
+}

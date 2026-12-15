@@ -1,0 +1,13 @@
+{
+  "name": "scam-free-2027",
+  "version": "1.0.0",
+  "description": "Five free scam checks for your AI agent: lookalike domains, inbox phishing sweep, email spoofability, link X-ray and a plain-language scam second opinion. A holiday gift from the Trusterity team.",
+  "author": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "homepage": "https://github.com/trusterity/scam-free-2027",
+  "repository": "https://github.com/trusterity/scam-free-2027",
+  "license": "Apache-2.0",
+  "keywords": ["phishing", "scam-prevention", "fraud-prevention", "email-security", "dmarc", "typosquatting"]
+}

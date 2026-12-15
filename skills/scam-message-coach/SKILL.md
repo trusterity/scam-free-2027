@@ -1,6 +1,6 @@
 ---
 name: scam-message-coach
-description: Explains, in plain language, whether a pasted SMS, WhatsApp, Telegram, social-media DM or email matches a well-known scam pattern: "Hi Mum" family emergency, bank "fraud team" or safe-account messages, parcel delivery fees, fake job offers, investment and crypto schemes, romance, fake government or tax demands, tech support, marketplace overpayment. Lists the warning signs it found and what to do next. Use when someone asks "is this a scam?", "should I reply to this?", "my parent got this message", or wants help judging a suspicious message.
+description: Explains, in plain language, whether a pasted SMS, WhatsApp, Telegram, social-media DM or email matches a well-known scam pattern, such as "Hi Mum" family emergency, bank "fraud team" or safe-account messages, parcel delivery fees, fake job offers, investment and crypto schemes, romance, fake government or tax demands, tech support, marketplace overpayment. Lists the warning signs it found and what to do next. Use when someone asks "is this a scam?", "should I reply to this?", "my parent got this message", or wants help judging a suspicious message.
 ---
 
 # Scam or Not? A plain-language check for suspicious messages
