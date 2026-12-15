@@ -23,7 +23,7 @@
 
 **T-Frame** checks every email, link and message right where it arrives, in your browser, and explains in plain language when something's wrong: a lookalike sender, a fake login page, a "new bank details" request.
 
-It's the full check. The five small gifts below are about 5% of it.
+It's the full check. The five small gifts below are a few of its basic checks, without its scoring, data or real-time protection.
 
 **Install it for yourself, then for the people who forward you messages asking "is this real?"**: grandparents, parents, kids, your partner, anyone you care for.
 
