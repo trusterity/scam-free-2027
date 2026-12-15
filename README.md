@@ -10,12 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/hnbgfnkbjmblajmfifcpkdlnmddokpki?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027"><img src="https://img.shields.io/badge/%F0%9F%8E%81%20Main%20gift-T-Frame%20for%20Chrome-d93036?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Get T-Frame for Chrome"></a>
-  <a href="#the-five-small-gifts"><img src="https://img.shields.io/badge/Small%20gifts-5%20agent%20skills-141414?style=for-the-badge" alt="5 agent skills"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-405ff5?style=for-the-badge" alt="Apache 2.0"></a>
-</p>
-
-<p align="center">
   <img src="assets/banners/00-gift-pack-landscape.png" alt="Scam-Free 2027 from the Trusterity team: five small gift boxes and one big red-wrapped gift, T-Frame for Chrome" width="100%">
 </p>
 
