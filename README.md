@@ -101,7 +101,7 @@ Responsible use: check your own brand, domain and mailbox, or ones you're author
 
 | | |
 |---|---|
-| **[T-Frame](https://trusterity.io/t-frame?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about)**: prevent | Real-time protection at the point of interaction: messages, links, media and sender identity |
+| **[T-Frame](https://trusterity.io/t-frame?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about)** | Real-time protection at the point of interaction: messages, links, media and sender identity |
 | **[Monitor](https://trusterity.io/trust-defender?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about)** | Continuous monitoring of brand abuse, fraud campaigns and disinformation across social media, messengers and the web |
 | **[Investigate](https://trusterity.io/trust-defender?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about)** |  Deep digital investigations that connect fragmented signals into full cases |
 | **[TrustDefender](https://trusterity.io/trust-defender?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about)** | Impersonation and scam defence for financial services |
