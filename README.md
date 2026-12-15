@@ -46,7 +46,7 @@ Open-source [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills): 
 | 2 | **[Inbox Sweep](skills/inbox-phish-sweep/SKILL.md)** | Read-only check of your own mailbox for fake "new bank details", login lures and lookalike senders | *"Sweep my inbox for fake bank-detail emails, last 30 days"* |
 | 3 | **[Spoof Test](skills/email-spoofability-check/SKILL.md)** | Grades your SPF, DKIM and DMARC from A to F and writes the fixes | *"Can example.com be spoofed?"* |
 | 4 | **[Link X-Ray](skills/link-xray/SKILL.md)** | Shows where a link really goes, without ever opening it | *"Where does this link really go?"* |
-| 5 | **[Scam or Not?](skills/scam-message-coach/SKILL.md)** | A calm, plain-language second opinion on odd texts, DMs and calls | *"My dad got this text, is it a scam?"* |
+| 5 | **[Scam or Not?](skills/scam-message-coach/SKILL.md)** | A calm, plain-language second opinion on odd texts, DMs and emails | *"My dad got this text, is it a scam?"* |
 
 <details>
 <summary><b>See what each gift looks like</b></summary>
@@ -97,7 +97,7 @@ Responsible use: check your own brand, domain and mailbox, or ones you're author
 
 ## About Trusterity
 
-**[Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about) secures trust in an AI-driven world.** We protect people, brands and operations from AI-driven fraud, impersonation and disinformation, across email, messengers, the web and voice. Our roots are in more than a decade of digital investigations and OSINT.
+**[Trusterity](https://trusterity.io/?utm_source=github&utm_medium=readme&utm_campaign=scamfree2027&utm_content=about) secures trust in an AI-driven world.** We protect people, brands and operations from AI-driven fraud, impersonation and disinformation, across email, messengers and the web. Our roots are in more than a decade of digital investigations and OSINT.
 
 | | |
 |---|---|

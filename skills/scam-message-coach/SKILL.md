@@ -1,6 +1,6 @@
 ---
 name: scam-message-coach
-description: Explains, in plain language, whether a pasted SMS, WhatsApp, Telegram, social-media DM, voicemail transcript or email matches a well-known scam pattern: "Hi Mum" family emergency, bank "fraud team" or safe-account calls, parcel delivery fees, fake job offers, investment and crypto schemes, romance, fake government or tax demands, tech support, marketplace overpayment. Lists the warning signs it found and what to do next. Use when someone asks "is this a scam?", "should I reply to this?", "my parent got this message", or wants help judging a suspicious message.
+description: Explains, in plain language, whether a pasted SMS, WhatsApp, Telegram, social-media DM or email matches a well-known scam pattern: "Hi Mum" family emergency, bank "fraud team" or safe-account messages, parcel delivery fees, fake job offers, investment and crypto schemes, romance, fake government or tax demands, tech support, marketplace overpayment. Lists the warning signs it found and what to do next. Use when someone asks "is this a scam?", "should I reply to this?", "my parent got this message", or wants help judging a suspicious message.
 ---
 
 # Scam or Not? A plain-language check for suspicious messages
@@ -31,7 +31,7 @@ Pick the closest pattern or patterns. If nothing fits, say so.
 | Pattern | Typical signs |
 |---|---|
 | **Family emergency ("Hi Mum/Dad")** | New number, "lost my phone", urgent money for a bill or rent, can't talk on the phone |
-| **Bank or "fraud team" impersonation** | "Suspicious payment on your account", asks to move money to a "safe account", read out a code, or install an app. Caller ID can be faked |
+| **Bank or "fraud team" impersonation** | "Suspicious payment on your account", asks to move money to a "safe account", share a code, or install an app. The sender name can be faked |
 | **Delivery fee** | Missed parcel, small redelivery or customs fee, link to pay |
 | **Government or tax** | Refund or penalty, threat of arrest or fines, payment by gift card, crypto or link |
 | **Fake job / task scam** | Unsolicited offer, high pay for easy tasks (liking videos, rating products), "deposit to unlock earnings" |
